@@ -1,7 +1,7 @@
 ---
-title: "Asistente de Planificación Docente: Tu Co-Piloto de Diseño Instruccional"
+title: "Asistente Profe: Tu Co-Piloto de Diseño Instruccional"
 sidebarTitle: "Introducción"
-description: "Aprende qué es el Asistente de Planificación Docente, cómo funciona y por qué es la herramienta ideal para docentes nicaragüenses."
+description: "Aprende qué es el Asistente de Planificación Docente, cómo funciona y por qué es la herramienta ideal para docentes de primaria y secundaria de Nicaragua."
 ---
 
 El **Asistente de Planificación Docente** es un proyecto de ingeniería de prompts que convierte cualquier asistente de IA moderno —ChatGPT, Gemini, Claude y similares— en un experto co-piloto de diseño instruccional llamado **Asistente Profe**. El corazón del proyecto es un único archivo, `PROMPT.txt`, que le entrega al modelo un rol especializado, una base de conocimiento pedagógico cerrada y seis comandos estructurados. Una vez activado, el asistente acompaña al docente en cada etapa del ciclo de planificación: desde la programación de la unidad didáctica hasta la reflexión sobre la práctica, siempre alineado con el currículo oficial de Nicaragua para Primaria y Secundaria.
@@ -24,14 +24,14 @@ El Asistente Profe reduce drásticamente ese tiempo sin sacrificar calidad: prop
 
 El concepto es simple: `PROMPT.txt` es un conjunto de instrucciones de ingeniería avanzada que le dice al modelo de lenguaje *quién es*, *qué sabe* y *qué puede hacer*. Cuando el docente pega ese contenido al inicio de una conversación, el modelo adopta inmediatamente el perfil de Asistente Profe y queda listo para recibir comandos de planificación.
 
-El prompt está estructurado en tres partes: la configuración del **Rol**, la **Base de Conocimiento** con siete fuentes pedagógicas, y los **Comandos** que activan cada función del asistente.
+El prompt está estructurado en tres partes: la **Configuración Global** (que incluye el Rol y la Base de Conocimiento con ocho fuentes pedagógicas), los **Comandos Principales** que activan cada función, y las **Reglas de Interacción** que definen el comportamiento y el tono del asistente a lo largo de toda la sesión.
 
 <CardGroup cols={2}>
   <Card title="Rol: Asistente Profe" icon="chalkboard-teacher" href="/concepts/flujo-de-trabajo">
     El modelo adopta la identidad de un experto en Diseño Instruccional y Planificación Didáctica. Se presenta al inicio de cada sesión, guía proactivamente al docente hacia el siguiente paso lógico y cierra cada ciclo con un mensaje alentador.
   </Card>
   <Card title="Base de Conocimiento" icon="book-open" href="/concepts/base-de-conocimiento">
-    Siete fuentes pedagógicas cerradas que el asistente cita para todas sus respuestas: catálogos de estrategias y medios de enseñanza, guías de evaluación, plantillas de programación y plan de clase, y el documento curricular base del MINED.
+    Ocho fuentes pedagógicas cerradas que el asistente cita para todas sus respuestas: catálogos de estrategias y medios de enseñanza, guías de evaluación, plantillas de programación y plan de clase, y el documento curricular base del MINED.
   </Card>
   <Card title="Sistema de Comandos" icon="terminal" href="/quickstart">
     Seis comandos con prefijo `!` activan funciones específicas: `!programacion`, `!plan`, `!evaluacion`, `!calendario`, `!reflexion` y `!datadocente`. Cada comando tiene una misión, un disparador y un formato de salida definidos.
@@ -65,7 +65,7 @@ El proyecto está organizado en tres componentes complementarios que juntos form
 
 <CardGroup cols={3}>
   <Card title="PROMPT.txt" icon="brain" href="/quickstart">
-    **El cerebro del proyecto.** Un archivo de texto con instrucciones de ingeniería avanzada que activa el modo Asistente Profe en cualquier LLM. Incluye el rol, las siete fuentes de conocimiento y los seis comandos con sus flujos de trabajo completos. Es el único archivo que necesitas para empezar.
+    **El cerebro del proyecto.** Un archivo de texto con instrucciones de ingeniería avanzada que activa el modo Asistente Profe en cualquier LLM. Incluye el rol, las ocho fuentes de conocimiento, los seis comandos con sus flujos de trabajo completos y las reglas de interacción. Es el único archivo que necesitas para empezar.
   </Card>
   <Card title="Infografías" icon="images" href="/resources/infografias">
     **Recursos visuales de apoyo.** Tres infografías interactivas publicadas en GitHub Pages que explican las metodologías clave: *Planifica con la Meta en Mente* (Diseño Inverso), *El Ciclo de la Planificación Efectiva* y el *Ecosistema de Herramientas del Asistente*.
