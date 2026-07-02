@@ -1,0 +1,68 @@
+{
+  "projectType": "general",
+  "projectName": "Asistente de Planificación Docente",
+  "projectDescription": "A prompt-engineering toolkit that configures an AI assistant (ChatGPT, Gemini, etc.) to act as an expert instructional design co-pilot for Nicaraguan primary and secondary school teachers.",
+  "theme": "almond",
+  "primaryColor": "#2563EB",
+  "lightColor": "#EFF6FF",
+  "darkColor": "#1E3A8A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guía del Docente",
+        "groups": [
+          {
+            "group": "Introducción",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Conceptos Clave",
+            "pages": [
+              "concepts/diseno-inverso",
+              "concepts/flujo-de-trabajo",
+              "concepts/base-de-conocimiento"
+            ]
+          },
+          {
+            "group": "Comandos",
+            "pages": [
+              "commands/programacion",
+              "commands/plan",
+              "commands/evaluacion",
+              "commands/calendario",
+              "commands/reflexion",
+              "commands/datadocente"
+            ]
+          },
+          {
+            "group": "Recursos Visuales",
+            "pages": [
+              "resources/infografias",
+              "resources/ejemplos"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Advanced prompt engineering that transforms any LLM into 'Asistente Profe', an expert instructional design co-pilot",
+    "Six structured commands covering the full teaching cycle: !programacion, !plan, !evaluacion, !calendario, !reflexion, !datadocente",
+    "Aligned with the Nicaraguan primary and secondary curriculum (Unidad-Pedagógica-CCSS-10-11)",
+    "Backward Design (Diseño Inverso) methodology: define goals first, then evidence, then activities",
+    "Closed knowledge base of 14 methodological strategies and 14 teaching media for consistent output",
+    "Outputs in clean Markdown and importable CSV formats",
+    "Visual infographic resources illustrating workflows and the planning ecosystem"
+  ],
+  "publicApiSurface": [
+    "!programacion — fills in the Strategies and Teaching Media columns of a unit planning table",
+    "!plan — generates a full daily lesson plan (Inicio, Desarrollo, Culminación) from one planning row",
+    "!evaluacion — designs a student technique brief and an evaluation instrument (rubric/checklist) from one planning row",
+    "!calendario — converts a completed planning table into an importable CSV calendar file",
+    "!reflexion — generates reflective practice templates (daily diary or unit report) for the teacher",
+    "!datadocente — produces a CSV data-collection template with a legend for quantitative teaching data"
+  ]
+}

@@ -1,0 +1,112 @@
+---
+title: "Diseño Inverso: Planifica desde la Meta hacia las Actividades"
+sidebarTitle: "Diseño Inverso"
+description: "Comprende la metodología del Diseño Inverso (Backward Design) y cómo el Asistente Profe la aplica para crear planificaciones coherentes y efectivas."
+---
+
+El **Diseño Inverso** (*Backward Design*) es la base pedagógica sobre la que se construye todo el Asistente Profe. A diferencia de la planificación tradicional —que empieza por elegir actividades y contenidos— el Diseño Inverso invierte el proceso: primero defines con precisión la meta de aprendizaje, luego determines cómo sabrás que los estudiantes la alcanzaron, y solo entonces diseñas las actividades que los llevarán hasta ahí. Este enfoque garantiza que cada clase, cada recurso y cada evaluación trabajen juntos de forma coherente hacia un mismo destino.
+
+---
+
+## ¿Qué es el Diseño Inverso?
+
+El Diseño Inverso fue sistematizado por los educadores **Grant Wiggins y Jay McTighe** en su obra *Understanding by Design* (1998). Su premisa central es que la planificación debe comenzar por el final: ¿qué aprendizajes queremos ver en nuestros estudiantes cuando termine la unidad?
+
+Este cambio de perspectiva parece sencillo, pero transforma completamente la calidad de la planificación. Cuando el docente tiene claridad sobre la meta antes de elegir actividades, evita el fenómeno llamado *"actividades por actividades"* —clases entretenidas pero desconectadas del aprendizaje real.
+
+<Note>
+  La pregunta fundamental es: ¿qué quiero que MIS estudiantes sepan y puedan hacer al final de esta unidad?
+</Note>
+
+Al responder esta pregunta antes de cualquier otra decisión pedagógica, el docente convierte su planificación en un mapa con destino claro. El Asistente Profe opera exactamente bajo esta lógica en cada uno de sus comandos.
+
+---
+
+## Los 3 Pasos del Diseño Inverso
+
+<Steps>
+  <Step title="Paso 1 — Definir la Meta (¿A dónde vamos?)">
+    El primer paso consiste en declarar con total precisión los **Indicadores de Logro** que los estudiantes deben alcanzar. Un indicador bien redactado describe una conducta observable y medible: usa un verbo de acción concreto, señala el contenido y el nivel de desempeño esperado.
+
+    En el contexto nicaragüense, los Indicadores de Logro se derivan de la **Competencia de Grado** y deben estar alineados con el currículo oficial. El Asistente Profe valida automáticamente esta coherencia al momento de ejecutar `!programacion`, cruzando los indicadores proporcionados por el docente contra el documento curricular de referencia (*Unidad Pedagógica CCSS 10-11*).
+
+    **Ejemplo de indicador bien redactado:**
+    > *"Analiza las causas y consecuencias de los conflictos territoriales centroamericanos del siglo XIX a través de la revisión de fuentes primarias."*
+
+    Este indicador especifica el verbo (*analiza*), el contenido (*causas y consecuencias de conflictos territoriales*) y el contexto (*a través de fuentes primarias*). El Asistente Profe aplica la misma fórmula para validar y, si es necesario, sugerir mejoras en la redacción.
+  </Step>
+
+  <Step title="Paso 2 — Diseñar la Evidencia (¿Cómo lo sabemos?)">
+    Una vez definida la meta, el segundo paso —antes de pensar en cualquier clase— es diseñar la **Evaluación Sumativa**. Esta evaluación es la evidencia concreta que demostrará si los estudiantes alcanzaron el indicador.
+
+    Diseñar la evaluación en este momento (y no al final de la unidad) cumple una función estratégica: actúa como un *"contrato de éxito"*. Cuando el docente sabe exactamente con qué instrumento evaluará, todas las decisiones posteriores —qué estrategias usar, qué recursos necesitar, cuánto tiempo dedicar a cada contenido— quedan orientadas hacia ese estándar.
+
+    El Asistente Profe ejecuta este paso a través del comando `!evaluacion`, que diseña tanto el **Instructivo para el Estudiante** (qué se le pide hacer) como el **Instrumento de Evaluación** para el docente (rúbrica, lista de cotejo, guía de observación, etc.), construidos a partir del Indicador de Logro y sus Criterios de Evaluación.
+  </Step>
+
+  <Step title="Paso 3 — Planificar las Actividades (¿Cómo llegamos?)">
+    Solo después de tener clara la meta y la evidencia de éxito, el docente diseña las **actividades de aprendizaje diarias**. Este es el paso donde se eligen las estrategias metodológicas, los medios de enseñanza y la secuencia de cada sesión.
+
+    La gran ventaja de llegar a este paso con los dos anteriores resueltos es que la selección de actividades deja de ser arbitraria: cada decisión (¿uso ABP o Aula Invertida?, ¿empleo recursos digitales o manipulativos?) se evalúa con una sola pregunta — *¿esto acerca a mis estudiantes a la meta que definí?*
+
+    El Asistente Profe materializa este paso con el comando `!plan`, que desglosa las estrategias de la programación en actividades concretas para el **Inicio**, el **Desarrollo** y la **Culminación** de cada clase, integrando momentos de evaluación formativa a lo largo de la sesión.
+  </Step>
+</Steps>
+
+---
+
+## ¿Cómo lo aplica el Asistente Profe?
+
+Cada uno de los tres pasos del Diseño Inverso tiene su comando correspondiente. Esta alineación hace que el flujo de trabajo del Asistente Profe sea, en sí mismo, una implementación práctica de la metodología.
+
+<CardGroup cols={3}>
+  <Card title="Paso 1 → !programacion" icon="bullseye-arrow">
+    Valida los Indicadores de Logro, los mapea contra el currículo nicaragüense y genera la tabla de planificación completa, seleccionando estrategias y medios coherentes con cada indicador.
+  </Card>
+  <Card title="Paso 2 → !evaluacion" icon="clipboard-check">
+    Diseña el instrumento de evaluación sumativa **antes** de planificar las clases. Toma una sola fila de la programación y produce el instructivo para el estudiante y el instrumento para el docente.
+  </Card>
+  <Card title="Paso 3 → !plan" icon="calendar-days">
+    Detalla las actividades de cada sesión de clase (Inicio, Desarrollo, Culminación) a partir de las estrategias y medios ya seleccionados, con momentos de evaluación formativa integrados.
+  </Card>
+</CardGroup>
+
+---
+
+## La jerarquía curricular
+
+El Diseño Inverso funciona dentro de una estructura curricular mayor. Comprender esta jerarquía ayuda al docente a ver el lugar exacto que ocupa cada elemento de su planificación:
+
+```
+COMPETENCIA DE GRADO
+│
+│  Define la capacidad amplia y duradera que el estudiante debe desarrollar.
+│  (Ej.: "Analiza críticamente procesos históricos de América Latina...")
+│
+└──► INDICADOR DE LOGRO
+     │
+     │  Evidencia observable y medible de que la competencia se está desarrollando.
+     │  (Ej.: "Explica las causas del conflicto territorial entre Nicaragua y Honduras...")
+     │
+     └──► CRITERIO DE EVALUACIÓN
+          │
+          │  Dimensión específica que se evalúa del indicador.
+          │  Fórmula: Verbo + Contenido + Contexto
+          │  (Ej.: "Identifica las causas del conflicto mediante el análisis de mapas históricos.")
+          │
+          └──► INSTRUMENTO DE EVALUACIÓN
+               │
+               │  Herramienta que registra la evidencia del desempeño.
+               │  (Ej.: Rúbrica, Lista de Cotejo, Guía de Observación, Portafolio)
+               │
+               └──► ACTIVIDADES Y ESTRATEGIAS (el Paso 3)
+                    Diseñadas para que el estudiante demuestre el criterio.
+```
+
+Esta jerarquía explica por qué el Asistente Profe siempre pide los **Indicadores de Logro y los Criterios de Evaluación** como datos de entrada: sin ellos, no es posible hacer selecciones metodológicas coherentes ni diseñar instrumentos válidos.
+
+---
+
+<Tip>
+  Comienza siempre con `!programacion` antes de usar `!plan`. Al definir primero la tabla de planificación completa —con indicadores validados, estrategias y medios seleccionados— cada plan de clase diario que generes estará automáticamente alineado con las metas finales de la unidad. Saltar directamente a `!plan` sin esta base produce clases que pueden ser buenas en sí mismas pero incoherentes entre sí.
+</Tip>

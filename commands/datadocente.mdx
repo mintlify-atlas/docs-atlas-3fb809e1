@@ -1,0 +1,99 @@
+---
+title: "!datadocente: Registra Datos Cuantitativos de tu Práctica"
+sidebarTitle: "!datadocente"
+description: "Genera una plantilla CSV para recolectar datos numéricos sobre la efectividad de tus estrategias docentes y el rendimiento estudiantil con !datadocente."
+---
+
+El comando `!datadocente` genera una plantilla CSV con variables claramente definidas y escalas de medición estandarizadas, permitiéndote registrar métricas cuantitativas sobre tu práctica docente y el compromiso de tus estudiantes a lo largo del tiempo. Con cada clase registrada, construyes una base de datos que revela patrones, tendencias y oportunidades de mejora que de otra forma serían invisibles.
+
+## ¿Para qué sirve?
+
+A diferencia del comando `!reflexion`, que captura observaciones cualitativas y narrativas, `!datadocente` está diseñado para **medir y comparar con números**. Cada sesión queda registrada con puntuaciones que puedes graficar, promediar y analizar estadísticamente.
+
+<Info>
+  `!datadocente` es ideal para docentes que participan en **procesos de investigación-acción**, programas formales de mejora pedagógica, o que simplemente quieren tomar decisiones de planificación respaldadas por datos propios y no solo por intuición. El CSV generado es compatible con Google Sheets, Excel y cualquier herramienta de análisis de datos.
+</Info>
+
+## Las variables del CSV
+
+El Asistente Profe genera un bloque de código CSV con las siguientes cabeceras exactas:
+
+```csv
+ID_Clase,Fecha,Indicador,Estrategia_Principal,Efectividad_Estrategia_1a5,Participacion_Estudiantil_1a5,Logro_Indicador_1a5,Incidentes_Destac,Ajuste_Necesario
+```
+
+Cada columna tiene un propósito específico. Aquí la descripción completa:
+
+| Campo | Tipo | Escala | Descripción |
+|---|---|---|---|
+| `ID_Clase` | Número entero | — | Identificador único y secuencial de cada sesión registrada (ej. 1, 2, 3…). Facilita el ordenamiento y la referencia cruzada. |
+| `Fecha` | Fecha | DD/MM/AAAA | Fecha en que se ejecutó la sesión de clase. |
+| `Indicador` | Texto | — | Indicador de logro trabajado en la sesión, tal como aparece en la tabla de `!programacion`. |
+| `Estrategia_Principal` | Texto | — | Nombre de la estrategia metodológica principal utilizada (ej. ABP, Aula Invertida, Gamificación). |
+| `Efectividad_Estrategia_1a5` | Número entero | 1 a 5 | Calificación del docente sobre qué tan efectiva resultó la estrategia seleccionada para lograr el indicador. |
+| `Participacion_Estudiantil_1a5` | Número entero | 1 a 5 | Nivel de participación activa observado en el grupo durante la sesión. |
+| `Logro_Indicador_1a5` | Número entero | 1 a 5 | Estimación del docente sobre el grado de alcance del indicador de logro por parte del grupo. |
+| `Incidentes_Destac` | Texto | — | Campo libre para anotar cualquier incidente relevante: interrupción, descubrimiento inesperado, dificultad técnica, etc. |
+| `Ajuste_Necesario` | Texto (Sí/No o descripción) | — | Indica si se requiere un ajuste para la próxima sesión y, de ser así, cuál. |
+
+## Leyenda de escalas
+
+Todas las columnas numéricas (`_1a5`) utilizan la misma escala de valoración. Imprímela o pégala al inicio de tu hoja de cálculo como referencia:
+
+```
+ESCALA DE VALORACIÓN (1 a 5)
+─────────────────────────────────────────────
+1 = Muy bajo / Nada efectivo
+2 = Bajo / Poco efectivo
+3 = Medio / Moderadamente efectivo
+4 = Alto / Muy efectivo
+5 = Muy alto / Totalmente efectivo
+─────────────────────────────────────────────
+Aplica para: Efectividad_Estrategia, Participacion_Estudiantil, Logro_Indicador
+```
+
+## Ejemplo de datos reales
+
+A continuación se muestran cinco sesiones registradas de una unidad de Ciencias Sociales de 10.º grado. Observa cómo varían las puntuaciones según la estrategia utilizada y el indicador trabajado:
+
+```csv
+ID_Clase,Fecha,Indicador,Estrategia_Principal,Efectividad_Estrategia_1a5,Participacion_Estudiantil_1a5,Logro_Indicador_1a5,Incidentes_Destac,Ajuste_Necesario
+1,15/09/2025,"Identifica los factores geográficos de las regiones de Nicaragua",ABP,4,5,4,"Alta motivación al trabajar con mapas físicos","No – continuar con misma dinámica"
+2,17/09/2025,"Analiza características socioeconómicas del Pacífico y el Caribe",Aula Invertida,3,3,3,"Varios estudiantes no vieron el video previo","Sí – dedicar 10 min a revisión del video al inicio"
+3,22/09/2025,"Compara condiciones de vida urbanas y rurales usando estadísticas",Aprendizaje Colaborativo,5,5,4,"Debate muy productivo; un equipo presentó datos adicionales propios","No – replicar estructura de equipos"
+4,24/09/2025,"Evalúa el impacto de la migración interna en las regiones de Nicaragua",Gamificación,4,5,3,"La dinámica de juego fue muy bien recibida pero el tiempo fue insuficiente","Sí – ampliar a 2 sesiones para este indicador"
+5,29/09/2025,"Propone soluciones a problemas socioeconómicos regionales desde la perspectiva local",Aprendizaje Basado en Problemas,5,4,4,"Propuestas muy creativas; destacó participación de estudiantes normalmente pasivos","No – usar como modelo para próxima unidad"
+```
+
+## Analizando tus datos
+
+Una vez acumuladas varias sesiones, el CSV se convierte en una fuente poderosa de retroalimentación. Aquí algunas formas de aprovecharlo:
+
+<Tip>
+  **Importa el CSV a Google Sheets** y crea gráficas de línea para visualizar la evolución de `Logro_Indicador_1a5` a lo largo del tiempo. Podrás ver de un vistazo si el aprendizaje va en ascenso o si hay sesiones en que cae sistemáticamente.
+</Tip>
+
+<Tip>
+  **Filtra por `Estrategia_Principal`** y calcula el promedio de `Efectividad_Estrategia_1a5` para cada estrategia. Esto te dirá, con datos propios, cuáles estrategias funcionan mejor con tu grupo específico y para qué tipo de indicadores.
+</Tip>
+
+<Tip>
+  **Cruza `Participacion_Estudiantil_1a5` con `Logro_Indicador_1a5`**: si la participación es alta pero el logro es bajo (o viceversa), tienes una señal importante sobre la alineación entre las actividades y el indicador trabajado. Usa esa información al volver a `!programacion`.
+</Tip>
+
+## Ciclo de mejora basado en datos
+
+`!datadocente` no es un fin en sí mismo: es el **motor cuantitativo del ciclo de mejora docente**. Cada vez que registras una sesión, alimentas un ciclo que se vuelve más preciso con el tiempo.
+
+Recolecta datos sesión a sesión con la plantilla CSV → Analiza los patrones en Google Sheets o Excel al cerrar la unidad → Identifica qué estrategias y condiciones producen mejores resultados con tu grupo → Lleva esas conclusiones a `!programacion` para seleccionar estrategias con mayor evidencia → Ejecuta la nueva planificación → Registra nuevamente con `!datadocente`.
+
+Con cada ciclo completado, tus decisiones de planificación dejan de ser solo intuitivas y se apoyan en tu propio historial de práctica documentada.
+
+<CardGroup cols={2}>
+  <Card title="!reflexion" icon="pen-to-square" href="/commands/reflexion">
+    Complementa los datos cuantitativos con reflexiones cualitativas sobre cada sesión o unidad completa.
+  </Card>
+  <Card title="Flujo de Trabajo" icon="arrow-right-arrow-left" href="/concepts/flujo-de-trabajo">
+    Entiende cómo !datadocente encaja en el ciclo completo de planificación, ejecución y mejora.
+  </Card>
+</CardGroup>

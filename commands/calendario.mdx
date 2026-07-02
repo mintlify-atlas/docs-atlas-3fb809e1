@@ -1,0 +1,98 @@
+---
+title: "!calendario: Convierte tu Programación en un Cronograma CSV"
+sidebarTitle: "!calendario"
+description: "Genera un archivo CSV importable en Google Calendar o Outlook con todas tus clases programadas usando el comando !calendario del Asistente Profe."
+---
+
+El comando `!calendario` convierte tu tabla de programación didáctica completada —con la columna **Fecha** rellena en cada fila— en un archivo CSV listo para importar en Google Calendar, Outlook o cualquier aplicación de calendario estándar. En lugar de ingresar cada evento manualmente, obtienes todo tu cronograma de clases en segundos.
+
+## Prerequisitos
+
+<Warning>
+  Para ejecutar `!calendario` debes contar con una tabla de `!programacion` **completamente terminada y con la columna Fecha rellenada en cada fila**. El Asistente Profe confirmará que tienes esta columna antes de procesar el CSV. Sin fechas, el comando no puede generar ningún evento de calendario.
+</Warning>
+
+## Qué necesitas proporcionar
+
+El Asistente Profe te pedirá tres datos para construir el CSV correctamente:
+
+<Steps>
+  <Step title="Tu tabla de programación con fechas">
+    Pega la tabla de programación didáctica completa. Cada fila debe tener la columna **Fecha** rellenada con la fecha real de cada sesión de clase (por ejemplo, `15/09/2025`).
+  </Step>
+  <Step title="La hora de inicio de tus clases">
+    Indica a qué hora comienza cada sesión, por ejemplo **8:00 AM**. Si distintos grupos tienen distintos horarios, puedes especificar un horario por fila o aplicar uno global.
+  </Step>
+  <Step title="La duración de cada clase">
+    Especifica cuánto dura cada sesión, por ejemplo **90 minutos**. El Asistente Profe calculará automáticamente la hora de finalización para cada evento.
+  </Step>
+</Steps>
+
+## Estructura del CSV generado
+
+El archivo CSV producido por `!calendario` utiliza las cabeceras estándar reconocidas por Google Calendar, Outlook y otras aplicaciones compatibles:
+
+```csv
+Subject,Start Date,Start Time,End Date,End Time,Description,Location
+```
+
+A continuación se muestra un ejemplo completo con tres sesiones de una unidad de Ciencias Sociales de 10.º grado:
+
+```csv
+Subject,Start Date,Start Time,End Date,End Time,Description,Location
+"Identifica los factores geográficos que determinan la regionalización de Nicaragua",09/15/2025,08:00 AM,09/15/2025,09:30 AM,"Unidad 1: Geografía de Nicaragua – Estrategia: Aprendizaje Basado en Proyectos",Aula 3-B
+"Analiza las características socioeconómicas de las regiones del Pacífico y el Caribe",09/17/2025,08:00 AM,09/17/2025,09:30 AM,"Unidad 1: Geografía de Nicaragua – Estrategia: Aula Invertida",Aula 3-B
+"Compara las condiciones de vida en zonas urbanas y rurales de Nicaragua usando fuentes estadísticas",09/22/2025,08:00 AM,09/22/2025,09:30 AM,"Unidad 1: Geografía de Nicaragua – Estrategia: Aprendizaje Colaborativo",Aula 3-B
+```
+
+Cada fila corresponde a un indicador de logro de la programación y se convierte en un evento independiente en tu calendario.
+
+## Cómo importar a Google Calendar
+
+<Steps>
+  <Step title="Abre Google Calendar y ve a Configuración">
+    En [calendar.google.com](https://calendar.google.com), haz clic en el ícono de engranaje ⚙️ en la esquina superior derecha y selecciona **Configuración**.
+  </Step>
+  <Step title="Accede a Importar y exportar">
+    En el menú lateral izquierdo, desplázate hasta la sección **Importar y exportar** y haz clic en ella.
+  </Step>
+  <Step title="Selecciona tu archivo CSV e importa">
+    Bajo **Importar**, haz clic en **Seleccionar archivo del equipo** y elige el archivo CSV que generó el Asistente Profe. Asegúrate de seleccionar el calendario de destino correcto (por ejemplo, tu calendario de trabajo o uno específico para la materia). Luego haz clic en **Importar**.
+  </Step>
+  <Step title="Verifica los eventos importados">
+    Google Calendar mostrará un resumen indicando cuántos eventos se importaron correctamente. Revisa tu vista de mes o semana para confirmar que todos los eventos aparecen en las fechas y horarios esperados.
+  </Step>
+</Steps>
+
+## Cómo importar a Outlook
+
+<Steps>
+  <Step title="Usa la versión web de Outlook para importar CSV">
+    La versión de escritorio de Outlook importa archivos `.ics` (iCalendar), no CSV directamente. Para importar el CSV generado, accede a [outlook.live.com](https://outlook.live.com) o a tu cuenta institucional en Outlook Web. En la vista de Calendario, busca la opción **Agregar calendario** → **Cargar desde archivo** y selecciona tu CSV.
+  </Step>
+  <Step title="Importar un archivo iCalendar en Outlook de escritorio">
+    Si prefieres usar Outlook de escritorio (Windows), ve a **Archivo** → **Abrir y exportar** → **Importar/Exportar**. En el asistente, selecciona **Importar un archivo iCalendar o vCalendar (.ics)**. Nota: para esta ruta necesitarás convertir el CSV a formato `.ics` usando una herramienta en línea o pedirle al Asistente Profe que genere el formato `.ics` en su lugar.
+  </Step>
+  <Step title="Verifica y ajusta el calendario de destino">
+    Tras la importación, revisa que los eventos quedaron asignados al calendario correcto dentro de Outlook. Puedes moverlos o categorizarlos por materia usando colores o etiquetas.
+  </Step>
+</Steps>
+
+## Instrucciones de importación incluidas
+
+<Info>
+  El Asistente Profe no solo genera el bloque de texto CSV: también proporciona un **breve instructivo de importación** adaptado a tu situación junto con el archivo. Si mencionas que usas Google Calendar o Outlook, el instructivo será específico para esa plataforma. Si no especificas nada, recibirás instrucciones genéricas para ambas opciones.
+</Info>
+
+<Tip>
+  Puedes pedirle al Asistente Profe que personalice el CSV antes de descargarlo. Por ejemplo: **"Agrega el nombre del aula en la columna Location"**, **"Incluye el nombre de la unidad didáctica en el campo Subject junto al indicador"**, o **"Añade el nombre del grupo/sección en la columna Description"**. El asistente ajustará el CSV según tus preferencias.
+</Tip>
+
+<CardGroup cols={2}>
+  <Card title="!reflexion" icon="pen-to-square" href="/commands/reflexion">
+    Evalúa tu práctica docente después de ejecutar las clases programadas en el calendario.
+  </Card>
+  <Card title="!programacion" icon="table" href="/commands/programacion">
+    Crea o completa la tabla de programación didáctica que sirve de base para generar el calendario.
+  </Card>
+</CardGroup>

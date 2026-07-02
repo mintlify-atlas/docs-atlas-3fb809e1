@@ -1,0 +1,128 @@
+---
+title: "Infografías: Recursos Visuales de Planificación Docente"
+sidebarTitle: "Infografías"
+description: "Accede a las tres infografías interactivas del Asistente de Planificación Docente para entender el Diseño Inverso, el ciclo GEMS y el ecosistema completo de herramientas."
+---
+
+El proyecto incluye tres infografías interactivas (páginas HTML) que explican visualmente las metodologías y flujos de trabajo detrás del **Asistente Profe**. Alojadas en GitHub Pages, estas infografías complementan la documentación escrita y constituyen el punto de entrada ideal para docentes que aprenden mejor de forma visual. Cada una puede explorarse de forma independiente y en cualquier dispositivo.
+
+## Las tres infografías
+
+<CardGroup cols={1}>
+  <Card
+    title="Planifica con la Meta en Mente"
+    icon="diagram-project"
+    href="https://adavilam.github.io/asistente-planificacion-docente/infografia/index.html"
+  >
+    Introduce el **Diseño Inverso** en tres pasos (La Meta → El Mapa → El Camino) y muestra cómo la evaluación diagnóstica, formativa y sumativa se articulan en torno a los Indicadores de Logro. Ideal para docentes que quieren entender el fundamento pedagógico del Asistente Profe antes de usar los comandos.
+  </Card>
+  <Card
+    title="El Ciclo Virtuoso de Planificación con GEMS"
+    icon="chart-bar"
+    href="https://adavilam.github.io/asistente-planificacion-docente/infografia/ciclo.html"
+  >
+    Ilustra el **ciclo de seis pasos** que conecta los comandos del asistente en una secuencia coherente: de `!programacion` a `!reflexion` / `!datadocente` y de vuelta al inicio mejorado. Explica cómo cada etapa alimenta a la siguiente para crear un sistema de mejora continua.
+  </Card>
+  <Card
+    title="Ecosistema del Asistente Docente"
+    icon="image"
+    href="https://adavilam.github.io/asistente-planificacion-docente/infografia/ecosistema.html"
+  >
+    Presenta la **vista panorámica completa** del toolkit: los seis comandos con sus entradas, salidas y productos concretos (tabla de programación, plan de clase, rúbrica, CSV, plantillas de reflexión y datos). Perfecta como referencia rápida una vez que ya se conoce el flujo básico.
+  </Card>
+</CardGroup>
+
+<Tip>
+  Estas infografías son páginas HTML interactivas. Pasa el cursor sobre las tarjetas para activar animaciones y ver detalles adicionales de cada sección.
+</Tip>
+
+---
+
+## Infografía 1: Planifica con la Meta en Mente
+
+Esta infografía introduce el **Diseño Inverso** como fundamento pedagógico del Asistente Profe. Organizada como una línea de tiempo vertical, guía al docente a través de cinco momentos clave del proceso de planificación:
+
+### El Diagnóstico
+
+Antes de trazar cualquier ruta, es necesario saber desde dónde parten los estudiantes. La **evaluación diagnóstica** ofrece una foto inicial de los conocimientos previos, habilidades y preconceptos del grupo. Su momento clave es **antes de iniciar una nueva unidad didáctica**, y su finalidad es identificar fortalezas, debilidades y puntos de partida para cada indicador.
+
+### El Diseño Inverso en 3 Pasos
+
+El núcleo de la infografía es el enfoque de Wiggins & McTighe adaptado al currículo nicaragüense:
+
+| Paso | Nombre | Pregunta clave |
+|------|--------|----------------|
+| **1** | 🎯 **La Meta** | ¿A dónde quiero que lleguen mis estudiantes? Define los **Indicadores de Logro** con claridad y precisión. |
+| **2** | 🗺️ **El Mapa** | ¿Cómo se verá el éxito? Diseña la **Evaluación Sumativa** *antes* de planificar las clases para tener una evidencia clara del logro. |
+| **3** | 🚶 **El Camino** | ¿Qué actividades necesito brindar día a día? Diseña los **Planes de Clase** e integra la evaluación formativa para monitorear el avance. |
+
+### La Evaluación Formativa
+
+Los **checkpoints de evaluación formativa** se distribuyen a lo largo de la unidad, clase a clase. No tienen carácter sumativo: su propósito es dar retroalimentación oportuna al docente y al estudiante para ajustar el camino antes de llegar a la evaluación final.
+
+### La Evaluación Sumativa
+
+Diseñada en el Paso 2 (El Mapa), la evaluación sumativa es la **evidencia de logro** al final de la unidad. Al haber sido concebida antes de planificar las actividades, garantiza que todo el camino pedagógico apunte coherentemente al mismo destino.
+
+### La Reflexión
+
+Una vez concluida la unidad, el docente revisa los resultados y documenta sus aprendizajes. Esta reflexión post-unidad alimenta directamente la planificación del siguiente ciclo, cerrando el loop de mejora continua.
+
+<Note>
+  Para la explicación escrita completa del Diseño Inverso y cómo el Asistente Profe lo implementa en cada comando, consulta [Diseño Inverso](/concepts/diseno-inverso).
+</Note>
+
+---
+
+## Infografía 2: El Ciclo Virtuoso con GEMS
+
+Esta infografía presenta el **flujo de trabajo recomendado** del Asistente Profe como un ciclo virtuoso de seis etapas. Cada etapa está ligada a uno o más comandos y produce un entregable concreto que sirve de insumo para la siguiente.
+
+### Las 6 etapas del ciclo
+
+**Etapa 1 — Planificar la Unidad (`!programacion`)**
+El punto de partida estratégico. A partir de los datos curriculares provistos por el docente (indicadores, contenidos, criterios), el asistente selecciona las estrategias metodológicas y medios de enseñanza más adecuados y genera la **tabla de programación didáctica** completa.
+
+**Etapa 2 — Diseñar la Clase y la Evaluación (`!plan` + `!evaluacion`)**
+De la estrategia a la acción. Cada fila de la programación se convierte en un **plan de clase diario** estructurado en Inicio, Desarrollo y Culminación, acompañado de su respectivo instrumento de evaluación (rúbrica, lista de cotejo u otro).
+
+**Etapa 3 — Organizar el Tiempo (`!calendario`)**
+La planificación se integra en la agenda real del docente. El asistente genera un **archivo CSV** compatible con Google Calendar con los eventos de cada clase, listo para importar con un clic.
+
+**Etapa 4 — Ejecutar las Clases**
+El docente lleva a cabo las sesiones planificadas. Esta es la etapa de acción directa en el aula: el asistente no interviene aquí, pero toda la planificación previa garantiza que cada clase tenga propósito, estructura y criterios claros.
+
+**Etapa 5 — Reflexionar y Recolectar Datos (`!reflexion` / `!datadocente`)**
+Tras la ejecución, el docente documenta su práctica. `!reflexion` ofrece plantillas de reflexión cualitativa (Diario de Clase o Informe de Unidad) mientras que `!datadocente` genera una plantilla CSV para el registro de datos cuantitativos, como la efectividad percibida de cada estrategia en una escala del 1 al 5.
+
+**Etapa 6 — Cerrar el Ciclo: Mejora Continua (vuelve a `!programacion`)**
+Los aprendizajes de la reflexión y los datos recolectados informan la siguiente planificación. El docente regresa al Paso 1 con mayor conocimiento del grupo, de las estrategias más efectivas y de los contenidos que requieren refuerzo, iniciando un ciclo mejorado.
+
+<Note>
+  Consulta [Flujo de Trabajo](/concepts/flujo-de-trabajo) para una guía paso a paso de cómo ejecutar este ciclo en la práctica con el Asistente Profe.
+</Note>
+
+---
+
+## Infografía 3: Ecosistema del Asistente Docente
+
+Esta tercera infografía ofrece la **vista panorámica más completa** del toolkit. Organizada como un flujo vertical con flechas de conexión, muestra los seis comandos del asistente junto con sus entradas, sus productos concretos y cómo se interconectan para formar un ecosistema integrado de planificación docente.
+
+### Los seis nodos del ecosistema
+
+| # | Comando | Producto generado |
+|---|---------|-------------------|
+| 1 | `!programacion` | Tabla de Programación Didáctica (Markdown) |
+| 2 | `!plan` | Plan de Clase Diario estructurado (Markdown) |
+| 3 | `!evaluacion` | Rúbrica analítica o instrumento de evaluación (Markdown) |
+| 4 | `!reflexion` / `!datadocente` | Plantilla de reflexión cualitativa + CSV de datos cuantitativos |
+| 5 | *(apoyo proactivo)* | Plan de reforzamiento para estudiantes que necesitan apoyo |
+| 6 | `!calendario` | Archivo CSV importable a Google Calendar |
+
+La infografía visualiza cómo cada nodo recibe el producto del nodo anterior y genera el insumo para el siguiente, creando un sistema donde **la planificación se perfecciona continuamente** a través de la ejecución, la evaluación, el análisis de datos y la reflexión docente.
+
+Al final del flujo, el ecosistema se cierra con un **Ciclo Virtuoso** representado gráficamente mediante un diagrama de radar que muestra la distribución del tiempo y energía docente en cada fase.
+
+<Note>
+  Para explorar cada comando del ecosistema en profundidad, comienza por [!programacion](/commands/programacion), el punto de entrada recomendado del flujo de trabajo.
+</Note>
